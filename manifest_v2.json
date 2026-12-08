@@ -1,0 +1,56 @@
+{
+  "item": {
+    "id": "com.fps3d.targetband.camera",
+    "restype": "quick_app",
+    "name": "腕上点球",
+    "description": "手环上一款可以玩到练枪的程序",
+    "preview": [
+      "media/gameplay-landscape.png",
+      "media/gameplay-portrait-challenge.png",
+      "media/gameplay-portrait-free.png"
+    ],
+    "icon": "media/task-mxejrl0f2hh1r.webp",
+    "cover": "media/gameplay-landscape-3x2.png",
+    "author": [
+      {
+        "name": "qzqqzq",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "购买激活卡密（爱发电）",
+      "url": "https://afdian.com/item/433e680cf2f611f1af7252540083324c",
+      "icon": "link-simple"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.2.24",
+      "file_name": "downloads/TargetBand-9Pro-10Pro-Camera-v1.2.24.rpk",
+      "versionCode": 26
+    },
+    "xmb9p": {
+      "version": "1.2.24",
+      "file_name": "downloads/TargetBand-9Pro-10Pro-Camera-v1.2.24.rpk",
+      "versionCode": 26
+    },
+    "xmb11": {
+      "version": "1.2.24",
+      "file_name": "downloads/TargetBand-10-11-Camera-v1.2.24.rpk",
+      "versionCode": 26
+    },
+    "xmb9": {
+      "version": "1.2.24",
+      "file_name": "downloads/TargetBand-9-Camera-v1.2.24.rpk",
+      "versionCode": 26
+    },
+    "xmb10": {
+      "version": "1.2.24",
+      "file_name": "downloads/TargetBand-10-11-Camera-v1.2.24.rpk",
+      "versionCode": 26
+    }
+  },
+  "ext": {}
+}
