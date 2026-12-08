@@ -1,16 +1,19 @@
 {
   "item": {
-    "id": "com.fps3d.targetband.camera",
+    "id": "io.github.qzq_cell.targetband.camera",
     "restype": "quick_app",
     "name": "腕上点球",
-    "description": "手环上一款可以玩到练枪的程序",
+    "description": "《腕上点球》是一款小米手环上的像素风瞄准训练游戏。拖动屏幕或转动手腕来移动视角，把屏幕中央的准星对准靶球，再点「开火」。自由训练可以按自己的节奏练习，一分钟挑战会统计 60 秒内击中的靶球数量。设置中可以调节体感灵敏度、左右反转、靶球大小和准星样式。",
     "preview": [
-      "media/gameplay-landscape.png",
+      "media/cover-zh-CN.png",
       "media/gameplay-portrait-challenge.png",
-      "media/gameplay-portrait-free.png"
+      "media/gameplay-portrait-free.png",
+      "media/gameplay-landscape.png",
+      "media/preview-menu.png",
+      "media/preview-settings.png"
     ],
     "icon": "media/task-mxejrl0f2hh1r.webp",
-    "cover": "media/gameplay-landscape-3x2.png",
+    "cover": "media/task-mxezdbh634d24.webp",
     "author": [
       {
         "name": "qzqqzq",
@@ -28,27 +31,27 @@
   "downloads": {
     "xmb10p": {
       "version": "1.2.24",
-      "file_name": "downloads/TargetBand-9Pro-10Pro-Camera-v1.2.24.rpk",
+      "file_name": "downloads/TargetBand-9Pro-10Pro-Camera-v1.2.24-Release.rpk",
       "versionCode": 26
     },
     "xmb9p": {
       "version": "1.2.24",
-      "file_name": "downloads/TargetBand-9Pro-10Pro-Camera-v1.2.24.rpk",
+      "file_name": "downloads/TargetBand-9Pro-10Pro-Camera-v1.2.24-Release.rpk",
       "versionCode": 26
     },
     "xmb11": {
       "version": "1.2.24",
-      "file_name": "downloads/TargetBand-10-11-Camera-v1.2.24.rpk",
+      "file_name": "downloads/TargetBand-10-11-Camera-v1.2.24-Release.rpk",
       "versionCode": 26
     },
     "xmb9": {
       "version": "1.2.24",
-      "file_name": "downloads/TargetBand-9-Camera-v1.2.24.rpk",
+      "file_name": "downloads/TargetBand-9-Camera-v1.2.24-Release.rpk",
       "versionCode": 26
     },
     "xmb10": {
       "version": "1.2.24",
-      "file_name": "downloads/TargetBand-10-11-Camera-v1.2.24.rpk",
+      "file_name": "downloads/TargetBand-10-11-Camera-v1.2.24-Release.rpk",
       "versionCode": 26
     }
   },
